@@ -1,0 +1,13 @@
+services:
+  v-baby:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - v-baby-data:/app/data
+    environment:
+      - GROWTH_MS=${GROWTH_MS:-86400000}
+    restart: unless-stopped
+
+volumes:
+  v-baby-data:

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>V-Baby — Virtual Offspring</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>🧬 V-Baby</h1>
+		<p class="subtitle">Create characters, breed them, raise babies</p>
+	</header>
+	<main>
+		<section class="panel">
+			<h2>Create Character</h2>
+			<form id="create-form">
+				<div class="form-row">
+					<input type="text" id="char-name" placeholder="Character name" required maxlength="30">
+					<input type="text" id="char-traits" placeholder="Traits (comma separated)" required>
+					<button type="submit">Create</button>
+				</div>
+				<p class="hint">e.g. brave, fire, curious — at least 1, max 10</p>
+			</form>
+		</section>
+
+		<section class="panel">
+			<h2>Characters <span id="char-count"></span></h2>
+			<div id="characters" class="char-grid"></div>
+		</section>
+	</main>
+
+	<!-- Breed modal -->
+	<div id="breed-modal" class="modal hidden">
+		<div class="modal-card">
+			<h3>Breed Characters</h3>
+			<p id="breed-parents"></p>
+			<label for="baby-name">Baby Name</label>
+			<input type="text" id="baby-name" placeholder="Baby name" maxlength="30">
+			<label>Inherited Traits <span class="hint">(click to toggle)</span></label>
+			<div id="breed-traits" class="trait-picker"></div>
+			<label for="extra-traits">Extra Traits <span class="hint">(optional, comma separated)</span></label>
+			<input type="text" id="extra-traits" placeholder="">
+			<div class="modal-actions">
+				<button id="breed-confirm" class="primary">Breed</button>
+				<button id="breed-cancel">Cancel</button>
+			</div>
+			<p id="breed-error" class="error"></p>
+		</div>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>

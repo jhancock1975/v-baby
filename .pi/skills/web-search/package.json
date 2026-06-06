@@ -1,0 +1,12 @@
+{
+	"name": "web-search",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Free web search via DuckDuckGo - no API key required",
+	"dependencies": {
+		"@mozilla/readability": "^0.6.0",
+		"jsdom": "^27.0.1",
+		"turndown": "^7.2.2",
+		"turndown-plugin-gfm": "^1.0.2"
+	}
+}
